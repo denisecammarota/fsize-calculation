@@ -4,6 +4,8 @@ A short, hands-on tutorial on how to calculate the **final size** of an epidemic
 
 Each notebook works through the math first and then implements it in Python. Every analytical result is checked against a direct numerical integration of the model equations.
 
+This tutorial was developed for the publication 'A data-driven framework combining machine learning and mechanistic modeling for measles risk assessment at the municipal level' (preprint link to be made available soon)
+
 | Notebook | Model | Methods | Open |
 |---|---|---|---|
 | [`fsize_notebook1.ipynb`](fsize_notebook1.ipynb) | Classic SIR, homogeneous mixing | Closed-form solution with the Lambert *W* function vs. ODE integration | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/denisecammarota/fsize-calculation/blob/main/fsize_notebook1.ipynb) |
